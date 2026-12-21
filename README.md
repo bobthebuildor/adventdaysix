@@ -1,5 +1,6 @@
 # adventdaysix
 a cool ornament with flashing lights in the shape of Hamble from Humble Bundle
+the purpose of it is to look cool on my Christmas tree
 
 ![3d render of the pcb](https://cdn.hackclub.com/01a29697-24d9-7d80-9e70-7cc25f81d9b9/image_1_.png)
 ![PCB design](https://cdn.hackclub.com/01a29696-5c4c-79aa-b690-04780d4f92e1/screenshot_2026-12-21_035718.png)
